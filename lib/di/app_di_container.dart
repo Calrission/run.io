@@ -15,10 +15,12 @@ import 'package:runio/domain/storages/session_storage.dart';
 import 'package:runio/domain/usecases/get_auth_session.dart';
 import 'package:runio/domain/usecases/get_leaderboard_use_case.dart';
 import 'package:runio/domain/usecases/get_stats_use_case.dart';
+import 'package:runio/domain/usecases/get_user_use_case.dart';
 import 'package:runio/domain/usecases/login_use_case.dart';
 import 'package:runio/domain/usecases/logout_use_case.dart';
 import 'package:runio/domain/usecases/register_use_case.dart';
 import 'package:runio/presentation/bloc/auth_cubit/auth_cubit.dart';
+import 'package:runio/presentation/bloc/profile_cubit/profile_cubit.dart';
 
 class AppDiContainer extends DiContainer {
 
@@ -30,6 +32,7 @@ class AppDiContainer extends DiContainer {
     GetIt.I.registerSingleton(GetLeaderboardUseCase());
     GetIt.I.registerSingleton(GetStatsUseCase());
     GetIt.I.registerSingleton(GetAuthSessionUseCase());
+    GetIt.I.registerSingleton(GetUserUseCase());
   }
 
   @override
@@ -53,13 +56,8 @@ class AppDiContainer extends DiContainer {
   }
 
   @override
-  List<BlocBase<dynamic>> injectBloc() {
-    final blocs = [
-      AuthCubit()
-    ];
-    for (var bloc in blocs){
-      GetIt.I.registerSingleton(bloc);
-    }
-    return blocs;
+  void injectBloc() {
+    GetIt.I.registerSingleton<AuthCubit>(AuthCubit());
+    GetIt.I.registerSingleton<ProfileCubit>(ProfileCubit());
   }
 }

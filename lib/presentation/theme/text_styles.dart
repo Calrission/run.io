@@ -33,8 +33,8 @@ abstract class TS {
   );
 
   static TextStyle smallIconButton = GoogleFonts.inter(
-    fontSize: 8,
-    fontWeight: FontWeight.w500
+    fontSize: 10,
+    fontWeight: FontWeight.bold
   );
 
   static TextStyle titleBloc = GoogleFonts.inter(

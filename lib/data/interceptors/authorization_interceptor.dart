@@ -17,7 +17,7 @@ class AuthorizationInterceptor extends Interceptor {
       try {
         final session = await _storage.getSession();
         if (session != null){
-          options.headers["Authorization"] = session.accessToken;
+          options.headers["Authorization"] = "Bearer ${session.accessToken}";
         }
         handler.next(options);
       } on Object catch(e){
