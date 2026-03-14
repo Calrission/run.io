@@ -1,0 +1,16 @@
+{
+  "user": {
+    "id": "467bd251-3795-4c48-bf6f-72ebfd7855d3",
+    "email": "test@test.test",
+    "username": "test",
+    "first_name": "test",
+    "last_name": "test",
+    "total_area": 0,
+    "total_distance": 0,
+    "total_duration": "00:00:00",
+    "created_at": "2026-02-01T22:19:12.723423+03:00",
+    "last_login": null
+  },
+  "access": "access",
+  "refresh": "refresh"
+}

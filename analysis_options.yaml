@@ -1,0 +1,13 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # If you plan on using Freezed in combination with json_serializable, recent versions of
+    # json_serializable and meta may require you to disable the invalid_annotation_target warning.
+    # (https://pub.dev/packages/freezed)
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
