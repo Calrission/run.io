@@ -21,8 +21,15 @@ class TargetsWidget extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Text("Твоя цель", style: TS.titleBloc.use(context.palette.text)),
+              IconButton(
+                onPressed: (){
+
+                },
+                icon: Icon(Icons.edit),
+              )
             ],
           ),
         ],

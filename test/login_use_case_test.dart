@@ -6,7 +6,7 @@ import 'package:runio/data/repositories/auth_repository.dart';
 import 'package:runio/domain/entities/login_body.dart';
 import 'package:runio/domain/entities/session_entity.dart';
 import 'package:runio/core/errors/incorrect_login_body_exception.dart';
-import 'package:runio/domain/usecases/login_use_case.dart';
+import 'package:runio/domain/usecases/auth/login_use_case.dart';
 
 import 'mock/classes/storages.dart';
 import 'utils/res.dart';

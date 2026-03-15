@@ -6,10 +6,10 @@ import 'package:runio/core/bloc/with_loading.dart';
 import 'package:runio/domain/entities/login_body.dart';
 import 'package:runio/domain/entities/register_body.dart';
 import 'package:runio/domain/entities/session_entity.dart';
-import 'package:runio/domain/usecases/get_auth_session.dart';
-import 'package:runio/domain/usecases/login_use_case.dart';
-import 'package:runio/domain/usecases/logout_use_case.dart';
-import 'package:runio/domain/usecases/register_use_case.dart';
+import 'package:runio/domain/usecases/auth/get_auth_session.dart';
+import 'package:runio/domain/usecases/auth/login_use_case.dart';
+import 'package:runio/domain/usecases/auth/logout_use_case.dart';
+import 'package:runio/domain/usecases/auth/register_use_case.dart';
 
 part 'auth_state.dart';
 

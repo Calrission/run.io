@@ -5,7 +5,7 @@ import 'package:runio/core/bloc/with_data.dart';
 import 'package:runio/core/bloc/with_error.dart';
 import 'package:runio/core/bloc/with_loading.dart';
 import 'package:runio/domain/entities/user_entity.dart';
-import 'package:runio/domain/usecases/get_user_use_case.dart';
+import 'package:runio/domain/usecases/auth/get_user_use_case.dart';
 
 part 'profile_state.dart';
 

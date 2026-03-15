@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
             if (state is ErrorNotAuthorizedState && [LoginRoute.name, SignUpRoute.name].contains(_router.current.name)){
               return;
             }
-            _router.replace(const HomeRoute());
+            _router.replace(HomeRoute());
           },
           child: child,
         );

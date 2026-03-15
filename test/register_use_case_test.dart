@@ -8,7 +8,7 @@ import 'package:runio/core/errors/server_exception.dart';
 import 'package:runio/data/repositories/auth_repository.dart';
 import 'package:runio/domain/entities/register_body.dart';
 import 'package:runio/domain/entities/session_entity.dart';
-import 'package:runio/domain/usecases/register_use_case.dart';
+import 'package:runio/domain/usecases/auth/register_use_case.dart';
 
 import 'mock/classes/storages.dart';
 import 'utils/res.dart';
